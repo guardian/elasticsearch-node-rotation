@@ -32,7 +32,7 @@ jobs:
           popd
 
       - name: Riff-Raff upload
-        uses: guardian/actions-riff-raff@9b7f9fe778957e6dc3ef4ab70fec015119ccba83 # v.4.3.7
+        uses: guardian/actions-riff-raff@7db4b72a5d53eae74cf3699f3e67fd085d3ba8c7 # v.4.3.8
         with:
           githubToken: ${{ secrets.GITHUB_TOKEN }}
           roleArn: ${{ secrets.GU_RIFF_RAFF_ROLE_ARN }}
